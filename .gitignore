@@ -1,0 +1,7 @@
+/uploads/*
+!/uploads/.gitkeep
+/.env
+/.env.*
+!/config/.env.example
+*.log
+*.tmp
